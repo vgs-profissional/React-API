@@ -1,7 +1,7 @@
 import { useRef, useState } from "react"
 import { IconButton } from "../IconButton"
 import { Modal } from "../Modal"
-import { Textarea } from "../Textarea"
+import { TextArea } from "../TextArea"
 import { Subheading } from "../Subheading"
 import { IconChat } from "../icons/IconChat"
 import { IconArrowFoward } from "../icons/IconArrowFoward"
@@ -33,7 +33,7 @@ export const ModalComment = ({ isEditing }) => {
             <Modal ref={modalRef}>
                 <form action={onSubmit}>
                     <Subheading>{isEditing ? 'Editar comentário:' : 'Deixe seu comentário sobre o post:'}</Subheading>
-                    <Textarea required rows={8} name="text" placeholder="Digite aqui..." />
+                    <TextArea required rows={8} name="text" placeholder="Digite aqui..." />
                     <div className={styles.footer}>
                         <Button disabled={loading} type="submit">
                             {loading ? <Spinner /> : <>
